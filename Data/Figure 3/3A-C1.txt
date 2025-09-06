@@ -1,0 +1,6 @@
+Term	Fold Enrichment	FDR
+GO:0006811~monoatomic ion transport	10.89377735	6.72E-08
+GO:0055085~transmembrane transport	11.41252865	3.47E-06
+GO:0006826~iron ion transport	65.90735294	1.10E-05
+GO:0043066~negative regulation of apoptotic process	7.356477751	5.43E-04
+GO:0006869~lipid transport	17.37670322	6.44E-04

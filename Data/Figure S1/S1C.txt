@@ -1,0 +1,11 @@
+term	ratio	pvalue	count
+Systemic lupus erythematosus	5.889697	0.000149	14
+Viral carcinogenesis	3.874801	0.006063	14
+Metabolic pathways	1.767831	0.006063	46
+Rheumatoid arthritis	5.802657	0.025236	8
+Phagosome	3.79313	0.029155	11
+Alcoholism	3.353347	0.060297	11
+Human T-cell leukemia virus 1 infection	3.065776	0.060297	12
+Antigen processing and presentation	5.077325	0.072381	7
+Steroid biosynthesis	12.62078	0.094368	4
+Lysosome	3.73949	0.123394	8

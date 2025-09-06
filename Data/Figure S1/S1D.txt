@@ -1,0 +1,11 @@
+term	ratio	pvalue	count
+Complement and coagulation cascades	7.197549	0.000669887	11
+Platelet activation	4.428455696	0.120610551	9
+EGFR tyrosine kinase inhibitor resistance	5.381803797	0.157826	7
+Pathways in cancer	2.13251871	0.206599719	19
+Ferroptosis	7.500772	0.217744895	5
+Rap1 signaling pathway	2.874128	0.341164948	10
+ABC transporters	5.914070107	0.362679367	5
+VEGF signaling pathway	5.30227	0.41401243	5
+Ras signaling pathway	2.606200386	0.41401243	10
+Metabolic pathways	1.423410783	0.498906094	38

@@ -1,0 +1,6 @@
+Term	Fold Enrichment	FDR
+GO:0006629~lipid metabolic process	16.63195828	2.54E-15
+GO:0016126~sterol biosynthetic process	104.7615708	1.86E-05
+GO:0008203~cholesterol metabolic process	31.17704348	1.15E-04
+GO:0006695~cholesterol biosynthetic process	61.85921325	0.002391774
+GO:0006696~ergosterol biosynthetic process	162.3804348	0.007699914

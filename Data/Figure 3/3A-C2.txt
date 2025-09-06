@@ -1,0 +1,6 @@
+Term	Fold Enrichment	FDR
+GO:0015031~protein transport	10.577032	6.06E-08
+GO:0055085~transmembrane transport	10.77849928	1.67E-05
+GO:0006811~monoatomic ion transport	8.979113449	1.67E-05
+GO:0015833~peptide transport	169.7613636	0.022675479
+GO:1902600~proton transmembrane transport	23.21522922	0.093288545

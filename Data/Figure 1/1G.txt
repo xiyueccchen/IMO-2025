@@ -1,0 +1,6 @@
+Term	Fold Enrichment	FDR
+GO:0006629~lipid metabolic process	13.77550007	1.67E-08
+GO:0006631~fatty acid metabolic process	30.83384933	8.53E-07
+GO:0006633~fatty acid biosynthetic process	62.90105263	3.75E-06
+GO:0006637~acyl-CoA metabolic process	104.8350877	5.48E-04
+GO:0006693~prostaglandin metabolic process	78.62631579	0.0010576
